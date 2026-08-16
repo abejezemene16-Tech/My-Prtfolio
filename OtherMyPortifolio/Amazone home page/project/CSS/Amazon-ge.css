@@ -1,0 +1,389 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e3e6e6;
+}
+
+/* Common Border Hover Effect */
+.border {
+    border: 1px solid transparent;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+.border:hover {
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+/* ---------------- Navbar ---------------- */
+.navbar {
+    background-color: #131921;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    color: white;
+}
+
+/* 1. Logo */
+.nav-logo {
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo img {
+    width: 90px;
+    height: auto;
+    margin-top: 5px;
+}
+
+/* 2. Address */
+.nav-address {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.add-first {
+    color: #ccc;
+    font-size: 12px;
+    margin-left: 15px;
+}
+
+.add-icon {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.add-second {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* 3. Search Bar */
+.nav-search {
+    display: flex;
+    flex-grow: 1;
+    height: 40px;
+    border-radius: 4px;
+    margin: 0 15px;
+    overflow: hidden;
+}
+
+.nav-search:hover {
+    outline: 2px solid #f3a847;
+}
+
+.search-select {
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border: none;
+    border-right: 1px solid #ccc;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 0 5px;
+}
+
+.search-input {
+    width: 100%;
+    font-size: 15px;
+    border: none;
+    outline: none;
+    padding-left: 10px;
+}
+
+.search-icon {
+    background-color: #febd69;
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: #131921;
+    cursor: pointer;
+}
+
+.search-icon:hover {
+    background-color: #f3a847;
+}
+
+/* 4. Account & Orders */
+.nav-sign, .nav-return {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nav-sign span, .nav-return {
+    font-size: 12px;
+    color: #ccc;
+}
+
+.nav-second {
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+}
+
+/* 5. Cart */
+.nav-cart {
+    display: flex;
+    align-items: flex-end;
+    gap: 5px;
+    font-weight: bold;
+}
+
+.nav-cart i {
+    font-size: 26px;
+}
+
+/* ---------------- Sub Panel ---------------- */
+.panel {
+    background-color: #232f3e;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding-left: 15px;
+    gap: 15px;
+}
+
+.panel-all {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.ul-panel {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.ul-panel li a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    padding: 5px 8px;
+    border: 1px solid transparent;
+}
+
+.ul-panel li a:hover {
+    border: 1px solid white;
+    border-radius: 2px;
+}
+
+
+
+
+/* ---------------- Hero & Cards Layout ---------------- */
+.banner {
+    background-image: url("../../resourse/iamge/Amazon\ banner.jpg");
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+}
+
+.shop-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* አራቱን ካርዶች በ 1 ረድፍ እኩል ይከፍላቸዋል */
+    gap: 20px; /* በካርዶቹ መካከል ያለ ክፍተት */
+    padding: 0 10px;
+    margin-top: -200px;
+    position: relative;
+    z-index: 10;
+}
+
+.box {
+
+    background-color: white;
+    padding: 10px 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+
+.box-content h2 {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #0f1111;
+}
+
+.box-content a {
+    display: block;
+    margin-top: 15px;
+    color: #007185;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.box-content a:hover {
+    color: #c7511f;
+    text-decoration: underline;
+}
+
+
+/* Single Image Card */
+.box-img {
+    height: 270px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 10px;
+
+}
+
+/* 4 Images Quad Card */
+.box-quad {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px 0;
+    
+}
+
+.quad-item {
+    width: 48%;
+}
+
+.quad-item img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.quad-item p {
+    font-size: 12px;
+    color: #0f1111;
+    margin-top: 3px;
+}
+
+
+
+
+/* ---------------- Footer ---------------- */
+footer {
+    margin-top: 20px;
+}
+
+.foot-panel1 {
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.foot-panel1:hover {
+    background-color: #485769;
+}
+
+.foot-panel2 {
+    background-color: #222f3d;
+    color: white;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+}
+
+.foot-panel2 ul p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.foot-panel2 ul a {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #dddddd;
+    text-decoration: none;
+}
+
+.foot-panel2 ul a:hover {
+    text-decoration: underline;
+}
+
+.foot-panel3 {
+    background-color: #222f3d;
+    color: white;
+    border-top: 0.5px solid #4b5460;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foot-panel3 .logo img {
+    width: 70px;
+}
+
+.foot-panel4 {
+    background-color: #131a22;
+    color: white;
+    height: 80px;
+    font-size: 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.foot-panel4 a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.foot-panel4 a:hover {
+    text-decoration: underline;
+}
+
+/* ---------------- Responsive Styles ---------------- */
+/* @media (max-width: 900px) {
+    .box {
+        width: calc(50% - 10px);
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+    }
+    .nav-search {
+        order: 5;
+        width: 100%;
+        margin: 10px 0 0 0;
+    }
+    .box {
+        width: 100%;
+    }
+    .foot-panel2 {
+        flex-wrap: wrap;
+        height: auto;
+        padding-bottom: 20px;
+    }
+} */

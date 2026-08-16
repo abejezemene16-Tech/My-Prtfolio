@@ -1,0 +1,122 @@
+.hieght {
+  height: 120px;
+  background-color: #0d6efd;
+}
+
+/* .margin{
+
+    margin-left: 50%;
+    font-size: larger;
+} */
+
+.size {
+  font-size: 40px;
+}
+
+.color {
+  color: white;
+}
+
+.name {
+  font-size: 80px;
+  font-weight: 800;
+}
+.head4 {
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.Hieght {
+  height: 400px;
+}
+
+/* hero section animated typing*/
+
+/* Custom CSS ye typing animation */
+.typewriter-text {
+  display: inline-block;
+  overflow: hidden; /* kemetenu yalefewin text yedebikal */
+  white-space: nowrap; /* textu wode tach endaywerd yekelaklale */
+}
+
+/* Textun yemitsif animation */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.typewriter-text {
+  animation: blinkCursor 0.75s step-end infinite;
+}
+
+/* Yemibera ena yemitefa cursor */
+@keyframes blinkCursor {
+  from,
+  to {
+    border-right-color: transparent !important;
+  }
+  50% {
+    border-right-color: white !important;
+  }
+}
+
+.profile {
+  width: 100%;
+}
+
+.resume {
+  margin-top: 80px;
+}
+
+
+
+/* Contact */
+
+/* የካርዱ አጠቃላይ ቅርፅ (Hover ሲደረግ አይቀየርም) */
+.info-item {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* contact ላይ ለአይኮኗ ለስላሳ አኒሜሽን ለመስጠት */
+.info-item i {
+  transition: all 0.3s ease;
+}
+
+/* ካርዱ ላይ ማውስ ሲያርፍ (Hover) አይኮኗ ብቻ ሰማያዊ እንድትሆን */
+.info-item:hover i {
+  background-color: #3cb4f5 !important; /* ሰማያዊ ዳራ (Blue) */
+  color: hwb(58 27% 0%) !important; /* የአይኮኗ ቀለም ነጭ እንዲሆን */
+  transform: scale(1.1); /* ትንሽ ጎላ እንድትል (Optional) */
+}
+
+
+
+/* footer */
+
+/* Social Icons Style */
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1); /* የደበዘዘ ነጭ ዳራ */
+  /* color: #d630fc; */
+  text-decoration: none;
+  transition: all 0.3s ease; /* ለስላሳ እንቅስቃሴ */
+}
+
+/* Hover Effect (ማውስ ሲያርፍበት) */
+.social-icon:hover {
+  background-color: #20a7ef; /* Bootstrap Primary Blue */
+  /* color: #15c5f1; */
+  transform: translateY(-4px); /* ትንሽ ወደ ላይ ከፍ እንዲል */
+  box-shadow: 0 2px 10px rgba(13, 110, 253, 0.4); /* የሰማያዊ ብርሃን ጥላ (Glow) */
+}

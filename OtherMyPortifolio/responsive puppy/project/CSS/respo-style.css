@@ -1,0 +1,274 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+body{
+    
+    background-color: aqua;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+
+
+
+.head{
+
+    background-color: #195774;
+    padding: 20px 0;
+
+    
+
+}
+
+
+
+.head h2{
+
+    text-align: center;
+    color: white;
+
+}
+
+
+.banner {
+    margin-bottom: 25px;
+    margin-bottom: 50px;
+}
+
+
+
+
+
+
+img{
+    width: 100%;
+
+}
+
+
+
+
+
+.puppies img{
+
+    width: 90%;
+    display: block;
+    padding: 30px;
+
+}
+
+
+
+.puppies div{
+
+    margin-block: 30px;
+
+
+}
+
+
+
+.missing-text{
+
+    display: none;
+    background-color: crimson;
+    
+}
+
+
+
+.more{
+
+    text-align: center;
+    color: white;
+
+}
+
+
+
+
+
+.foot{
+    background-color: #195774;
+    text-align: center;
+    color:white;
+    padding-top: 18px;
+    padding-bottom: 31px;
+    margin-top: 40px;
+
+}
+
+
+
+
+               /* then the next is web responsiblity in different screen size ,example in PC/Desktop. the rule is first Mobile approch. */
+
+
+
+    /* For Smart phone  */
+
+
+/* @media (min-width:540px){
+
+    body{
+
+    background-color: rgb(0, 98, 255);
+}
+} */
+
+
+
+
+/* For Tablet  */
+
+
+/* @media (min-width:720px){
+
+
+    body{
+
+    background-color: rgb(168, 129, 183);
+}
+
+} */
+
+
+
+
+    /* For Laptop  */
+
+
+
+@media(min-width: 992px){
+
+
+    body{
+
+    background-color: rgb(251, 0, 255);
+}
+
+
+
+
+
+
+.missing-text{
+
+    background-color: crimson;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:354px;
+    height:350px;
+}
+
+
+
+
+
+
+.missing-text p {
+    color: white;
+    font-size: 30px;
+    font-weight: 900;
+    text-align: center;
+    padding: 15px; /* padding ወደ 5px ዝቅ ብሏል */
+}
+
+
+
+    
+    .puppies{
+
+    display: flex;
+    justify-content:center; 
+    gap:20px;
+    align-items: center;
+    
+
+
+} 
+
+
+
+.first-3, .third-3 {
+    width: 415px;
+    height: auto;
+}
+
+
+
+.first-3 img ,.third-3 img,.first-2 img, .second-2 img {
+    width: 100%;
+    height: auto;
+    object-fit: cover; /* ምስሉ ሳይጨፈለቅ እንዲገባ */
+}
+
+
+
+
+.more h1{
+
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: 900;
+    font-size:80px;
+
+}
+
+
+.two{
+
+    display: flex;
+    justify-content: center; /* መሀል ላይ ያደርጋቸዋል */
+    gap: 20px; /* በሁለቱ ሳጥኖች መካከል እኩል ክፍተት */
+
+}
+
+
+
+
+
+/* የሁለቱ ሳጥኖች እኩል መጠን (ከላይኞቹ ትንሽ ከፍ ያሉ) */
+.first-2, .second-2 {
+    width: 600px;
+    height: auto;
+}
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+ /* For Large Screen.  */
+
+
+
+/* @media(min-width: 1140px ){
+
+
+    body{
+
+    background-color: rgb(217, 255, 0);
+}
+
+
+
+} */
+

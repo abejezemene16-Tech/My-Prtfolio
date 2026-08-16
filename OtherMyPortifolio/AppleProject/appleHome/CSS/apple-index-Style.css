@@ -1,0 +1,714 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f5f7; /* Swapped to Apple's signature light gray */
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/*  This is Header */
+
+.header-wrapper {
+  background-color: rgba(0, 0, 0, 0.8); /* Slightly transparent black */
+  position: sticky;
+  top: 0px;
+  margin-top: 3px;
+  width: 100%;
+  height: 50px;
+  z-index: 100; /* Ensures header stays above the scrolling content */
+  backdrop-filter: blur(10px); /* Adds that nice frosted glass effect */
+}
+
+.header-ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 16px;
+  font-size: 12px;
+}
+
+.header-ul a {
+  color: #e8e8ed;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 20.3s ease; /* Smooth hover effect */
+}
+
+.header-ul img {
+  width: 16px;
+  display: block;
+}
+
+.first-icon {
+  padding-left: 88px;
+}
+
+.second-icon {
+  padding-right: 88px;
+}
+
+/* This is First Section */
+
+.first-section {
+  padding-top: 50px;
+}
+
+.text {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Added specific typography sizing for the hero text */
+.model {
+  font-size: 14px;
+  font-weight: normal;
+}
+.product-title {
+  font-size: 48px;
+  font-weight: 600;
+  margin: 5px 0;
+}
+.brief-description {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.links-wrapper {
+  text-align: center; /* This is the safe, responsive way to center your link */
+  margin-bottom: 30px;
+}
+
+.links-wrapper a {
+  text-decoration: none;
+  color: #0066cc; /* Apple's signature blue link color */
+  font-size: 17px;
+}
+
+.links-wrapper a:hover {
+  text-decoration: underline;
+}
+
+.mac-laptop {
+  text-align: center;
+  padding: 0 20px;
+  margin: 30px auto;
+}
+
+.mac-laptop img {
+  width: 80%;
+  height: auto;
+}
+
+/* This is Second Section */
+
+.second-section {
+  background-image: url("../../resources/images-used/home/iphone11-pro-bg.jpg");
+  width: 100%;
+  height: 580px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding-top: 30px;
+}
+
+.Pro11 {
+  text-align: center;
+  color: white;
+  padding-top: 30px;
+}
+
+.pro {
+  text-align: center;
+  color: white;
+  padding-top: 15px;
+  font-weight: normal;
+}
+
+.back {
+  text-align: center;
+  margin-top: 18px;
+}
+
+.back a {
+  text-decoration: none;
+  color: #0066cc; /* Apple's signature blue link color */
+  font-size: 17px;
+}
+
+.back a:hover {
+  text-decoration: underline;
+}
+
+/* This is Third Section */
+
+.third-section {
+  background-image: url("../../resources/images-used/home/iphone11-bg.jpg");
+  width: 100%;
+  height: 500px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 30px 12px;
+}
+
+.third h1 {
+  text-align: center;
+  color: black;
+  padding-top: 30px;
+  font-weight: 600;
+}
+
+.third h5 {
+  text-align: center;
+  color: black;
+  padding-top: 15px;
+  font-weight: normal;
+  font-size: 14px;
+}
+
+.buy {
+  text-align: center;
+  padding-top: 19px;
+  padding-bottom: 26px;
+}
+
+.buy a {
+  text-decoration: none;
+  color: #0066cc; /* Apple's signature blue link color */
+  font-size: 17px;
+}
+
+.buy a:hover {
+  text-decoration: underline;
+}
+
+/* this is Fourth Section */
+
+.appleWatch-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px; /* በሁለቱ ሳጥኖች መካከል እኩል ክፍተት */
+  margin: 13px auto;
+  width: 100%;
+  padding: 30px 12px;
+}
+
+.two-1,
+.applecards {
+  object-fit: cover;
+  flex: 1;
+  min-height: 439px;
+  /* ፅሁፎችን ወደ ላይ ለማስጠጋት */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* ፅሁፎቹ ወደ ላይ እንዲወጡ ያደርጋል */
+  align-items: center; /* ፅሁፎቹ በመሃል (Center) እንዲሆኑ */
+  padding-top: 8px; /* ከላይኛው ጠርዝ ጋር እንዳይላተም */
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #fafafa; /* ምስሉ እስኪመጣ ጊዜያዊ ቀለም */
+}
+
+/* Three Apple's  Watch */
+
+.two-1 {
+  background-image: url("../../resources/images-used/home/watch-series-5.jpg  ");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  padding-top: 30px;
+  padding-bottom: 3px;
+}
+
+.icon img {
+  width: 23px;
+  display: block;
+  color: black;
+  /* filter: brightness(0); */
+  filter: invert(1);
+}
+
+.Watchs a {
+  text-decoration: none;
+  color: #0066cc; /* Apple's signature blue link color */
+  font-size: 17px;
+}
+
+.Watchs a:hover {
+  text-decoration: underline;
+}
+
+/* Single Phone and card */
+
+.applecards {
+  background-image: url("../../resources/images-used/home/apple-card.jpg   ");
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+}
+
+.card img {
+  width: auto;
+  padding-top: 30px;
+}
+
+.carda {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.carda a {
+  text-decoration: none;
+  color: #0066cc; /* Apple's signature blue link color */
+  font-size: 17px;
+}
+
+.carda a:hover {
+  text-decoration: underline;
+}
+
+/* ለአምስተኛው ክፍል ዋና ማቀፊያ */
+
+.child-pod {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px; /* በሁለቱ ሳጥኖች መካከል እኩል ክፍተት */
+  margin: 13px auto;
+  padding: 30px 12px; /* ከዳር እና ከዳር ትንሽ ክፍተት እንዲኖር */
+  width: 100%;
+}
+
+/* ለሁለቱም ካርዶች እኩል ይዘት የሚሰጥ */
+
+.child,
+.pod {
+  flex: 1; /* ሁለቱም እኩል ስፋት (50% / 50%) እንዲይዙ ያደርጋል */
+  min-height: 500px; /* የካርዶቹ ቁመት */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-left: 30px;
+}
+
+/* Left part */
+
+.child {
+  background-image: url("../../resources/images-used/home/apple-tv-background.jpg");
+  /* background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  background-position: center; */
+}
+
+.tv {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  padding-top: 30px;
+  padding-bottom: 3px;
+}
+
+.tv h3 {
+  letter-spacing: -1px;
+}
+
+.tv img {
+  width: 23px;
+  display: block;
+  color: black;
+  /* filter: brightness(0); */
+  filter: invert(1);
+}
+
+.TEXT {
+  text-align: center;
+  font-weight: normal;
+  padding-top: 167px;
+}
+
+.TEXT h5 {
+  font-weight: normal;
+  letter-spacing: 5px;
+}
+
+.TEXT h2 {
+  font-weight: lighter;
+  letter-spacing: 37px;
+  font-weight: 400;
+  padding-left: 30px;
+  padding-top: 4px;
+}
+
+/* Right part */
+
+.pod {
+  background-image: url("../../resources/images-used/home/air-pods.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  background-position: center;
+  width: 100%;
+
+  /* padding-left: 240px;
+  
+ */
+}
+
+.texts {
+  text-align: center;
+  color: white;
+}
+
+.texts h1 {
+  font-weight: 600;
+  color: rgb(165, 163, 159);
+}
+
+.texts h5 {
+  font-weight: normal;
+}
+
+.Linkss {
+  text-align: center;
+  margin-top: 18px;
+}
+
+.Linkss a {
+  text-decoration: none;
+  color: #0066cc; /* Apple's signature blue link color */
+  font-size: 17px;
+}
+
+.Linkss a:hover {
+  text-decoration: underline;
+}
+
+/* Sixth ክፍል ዋና ማቀፊያ */
+
+.Mac-Pad {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px; /* በሁለቱ ሳጥኖች መካከል እኩል ክፍተት */
+  margin: 13px auto;
+  padding: 40px 12px; /* ከዳር እና ከዳር ትንሽ ክፍተት እንዲኖር */
+  width: 100%;
+}
+
+/* ለሁለቱም ካርዶች እኩል ይዘት የሚሰጥ */
+
+.mac-book,
+.ipad {
+  flex: 1; /* ሁለቱም እኩል ስፋት (50% / 50%) እንዲይዙ ያደርጋል */
+  min-height: 500px; /* የካርዶቹ ቁመት */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-left: 30px;
+}
+
+/* Left part */
+
+.mac-book {
+  background-image: url("../../resources/images-used/home/macbook-pro.jpg");
+}
+
+.texting {
+  padding-top: 29px;
+}
+
+.texting h1 {
+  text-align: center;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 3px;
+}
+
+.texting h4 {
+  text-align: center;
+  font-weight: normal;
+  color: white;
+  letter-spacing: 3px;
+}
+
+.Link-more {
+  text-align: center;
+  margin-top: 18px;
+}
+
+.Link-more a {
+  text-decoration: none;
+  color: #0066cc; /* Apple's signature blue link color */
+  font-size: 17px;
+}
+
+.Link-more a:hover {
+  text-decoration: underline;
+}
+
+/* right part */
+
+.ipad {
+  background-image: url("../../resources/images-used/home/new-ipad.jpg");
+}
+
+.TEXTING {
+  padding-top: 29px;
+}
+
+.TEXTING h1 {
+  text-align: center;
+  font-weight: 600;
+  color: black;
+  letter-spacing: 2px;
+}
+
+.TEXTING h4 {
+  text-align: center;
+  font-weight: normal;
+  color: black;
+  letter-spacing: 1px;
+}
+
+.pad-link {
+  text-align: center;
+  margin-top: 18px;
+}
+
+.pad-link a {
+  text-decoration: none;
+  color: #0066cc; /* Apple's signature blue link color */
+  font-size: 17px;
+}
+
+.pad-link a:hover {
+  text-decoration: underline;
+}
+
+.paragraph-1 {
+  padding: 1px 120px;
+}
+
+/* ----------------------------------------------------
+
+              FOOTER PART    
+
+----------------------------------------------------*/
+
+/* ዋናው የፉተር መያዣ (Grid እዚህ ላይ ነው የሚሰራው) */
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 እኩል ስፋት ያላቸው ኮለሞችን ይፈጥራል */
+  gap: 20px; /* በኮለሞቹ መካከል ያለው ክፍተት */
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 35px 100px;
+  background-color: #f5f5f7; /* የ Apple ፉተር አይነት የጀርባ ቀለም */
+}
+
+
+
+.paragraph-1 p{
+
+  font-size: 13px;
+
+}
+
+
+
+.paragraph-1 p a{
+
+  text-decoration: none;
+  color: #89bff5;
+
+}
+
+
+.paragraph-1 p a:hover{
+
+  text-decoration: underline;
+  color: #f12759;
+
+}
+
+/* በእያንዳንዱ ኮለም ውስጥ ያሉ ነገሮች አቀማመጥ */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px; /* በአንድ ኮለም ውስጥ ያሉ ሴክሽኖችን ለማራራቅ (ለምሳሌ Services እና Account) */
+}
+
+/* የርዕሶች ስታይል */
+
+.footer-column {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin: 0 0 10px 0;
+}
+
+/* የሊንኮች ዝርዝር (ul) ማስተካከያ */
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 9px;
+}
+
+/* የሊንኮቹ ከለር እና ቴክስት ስታይል */
+.footer-column ul li a {
+  text-decoration: none;
+  color: #515154;
+  font-size: 12px;
+  transition: color 0.2s ease;
+}
+
+/* ማውሱ ሊንኩ ላይ ሲያርፍ (Hover) */
+.footer-column ul li a:hover {
+  color: #1d1d1f;
+  text-decoration: underline;
+}
+
+
+
+
+.paragraph-2{
+  padding-left: 90px;
+  padding-bottom: 20px;
+  font-size: 14px;
+
+}
+
+
+
+.paragraph-2 p a{
+
+  text-decoration: none;
+  color: #8ca1b7;
+
+}
+
+
+.paragraph-2 p a:hover{
+
+  text-decoration: underline;
+  color: #f12759;
+
+}
+
+
+
+
+
+hr{
+
+  border: none;
+  border-top: 0.9px solid rgb(202, 209, 211);
+  margin: 15px auto;
+  width: 90%;
+
+}
+
+
+
+
+.thelast{
+
+  display: flex;
+  justify-content: space-evenly;
+  padding-left: 3px;
+  padding-bottom: 50px;
+  padding-top: 18px;
+  font-size: 12px;
+
+}
+
+
+.ul-Linkss{
+
+  display: flex;
+  justify-content: space-between;
+  
+  list-style: none;
+  
+}
+
+
+
+
+.ul-Linkss a{
+
+  text-decoration: none;
+  color: #5a5a78;
+  padding: 0 10px;
+  border-right: 0.5px solid gray;
+
+}
+
+
+
+.ul-Linkss a:last-child{
+
+  /* border-right:none; */
+
+}
+
+
+
+
+
+
+
+.ul-Linkss a:hover{
+
+  text-decoration: underline;
+  color: #cc21e2;
+  
+
+}
+
+
+/* 📱 ለስልክ ስክሪን (Responsive) ማስተካከያ */
+@media (max-width: 700px) {
+  .footer-container {
+    grid-template-columns: 1fr; /* በስልክ ላይ 5ቱ ኮለሞች እርስ በርስ ተደራርበው 1 ኮለም ይሆናሉ */
+    gap: 30px;
+  }
+
+
+  hr{
+
+  border: none;
+  border-top: none;
+
+}
+
+.thelast{
+
+  display:none;
+
+}
+
+}
